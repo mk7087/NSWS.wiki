@@ -1,6 +1,6 @@
 Welcome to the **NSWS** wiki!
 
 ****
-Language  
+### Language  
 [**英語**]()  
-[**日本語**]()  
+[日本語]()  
