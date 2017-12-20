@@ -1,3 +1,3 @@
-[Home](https://github.com/mk7087/NSWS/wiki)
+Home
 ****
 Welcome to the **NSWS** wiki!
